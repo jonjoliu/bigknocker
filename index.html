@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Big Knocker Fruits 大脑壳水果捕手</title>
-<meta name="claude:search" content="Bilingual Chinese and English company website for a seasonal fruit seller, Big Knocker Fruits Inc. It opens on a photo of a mandarin orchard, then a product page in the style of a fruit brand catalogue: each mandarin gift box and the June bayberries get a full-width colour band with a large photo, tagline, description and an expandable product details panel. Ends with a season calendar, about text and contact details with a WeChat QR code.">
+<meta name="claude:search" content="Bilingual Chinese and English company website for a seasonal fruit seller, Big Knocker Fruits Inc. It opens on a photo of a mandarin orchard, then the story of Yongquan mandarins (origin, a taste comparison table, how they are grown), then a product page in the style of a fruit brand catalogue: each mandarin gift box and the June bayberries get a full-width colour band with a large photo, tagline, description and an expandable product details panel. Ends with a season calendar, about text and contact details with a WeChat QR code.">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif+SC:wght@700&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a fruit brand's product catalogue, confident and generous
    IDEA each gift box is a product "range" like a kiwifruit brand page: its own colour band taken from its own packaging
@@ -21,7 +21,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -82,10 +82,10 @@ html[data-lang=en] .hero h1{font:400 clamp(48px,6.6vw,92px)/1 Anton,Impact,sans-
   <div class="wrap">
     <div>
       <h1><span class="zh">我们的水果</span><span class="en">Our fruit</span></h1>
-      <p><span class="zh">一年只追两季：十二月的涌泉蜜桔，六月的杨梅。当季才上，过季不卖。</span><span class="en">Two harvests a year: Yongquan mandarins in December, bayberries in June. In season only.</span></p>
+      <p><span class="zh">一年只追两季：冬天的涌泉蜜桔，六月的杨梅。当季才上，过季不卖。</span><span class="en">Two harvests a year: Yongquan mandarins in winter, bayberries in June. In season only.</span></p>
     </div>
     <div class="chips">
-        <a class="chip" href="#mandarins"><i style="background:#f29321"></i><span><span class="zh">涌泉蜜桔</span><span class="en">Yongquan mandarins</span> <small><span class="zh">4 款 · 十二月</span><span class="en">4 boxes · Dec</span></small></span></a>
+        <a class="chip" href="#mandarins"><i style="background:#f29321"></i><span><span class="zh">涌泉蜜桔</span><span class="en">Yongquan mandarins</span> <small><span class="zh">4 款 · 11–12 月</span><span class="en">4 boxes · Nov–Dec</span></small></span></a>
         <a class="chip" href="#bayberry"><i style="background:#6b0f27"></i><span><span class="zh">杨梅</span><span class="en">Bayberries</span> <small><span class="zh">六月</span><span class="en">June</span></small></span></a>
     </div>
   </div>
@@ -127,11 +127,115 @@ html[data-lang=en] .prod h3{font:400 clamp(36px,4.8vw,58px)/1.02 Anton,Impact,sa
   <div class="cat"><div class="wrap">
     <div>
       <h2><span class="zh">涌泉蜜桔</span><span class="en">Yongquan mandarins</span></h2>
-      <p><span class="zh">产自浙江临海涌泉镇，出了名的“没有核的橘子”：皮薄好剥，果肉化渣，甜度高。我们按场合做了四种包装。</span><span class="en">From Yongquan town in Linhai, Zhejiang, known as the "mandarin without seeds": thin easy-peel skin, tender flesh, high sweetness. We pack them four ways for different occasions.</span></p>
+      <p><span class="zh">产自浙江临海涌泉镇，出了名的“没有核的橘子”：皮薄好剥，果肉化渣，甜度高。从老树上自然熟了才摘，每年 11 月中下旬上市，我们按场合做了四种包装。</span><span class="en">From Yongquan town in Linhai, Zhejiang, known as the "mandarin without seeds": thin easy-peel skin, tender flesh, high sweetness. Picked ripe from old trees from mid to late November, and packed four ways for different occasions.</span></p>
     </div>
-    <span class="when" style="background:#f29321"><span class="zh">十二月上市</span><span class="en">In season: December</span></span>
+    <span class="when" style="background:#f29321"><span class="zh">11 月中下旬 – 12 月</span><span class="en">Mid Nov – Dec</span></span>
   </div></div>
 
+
+<style>
+.story{background:linear-gradient(180deg,light-dark(#e4f2fb,#0f1a22),light-dark(#fff8ee,#160c0b));color:var(--ink)}
+.arc{display:block;width:min(560px,100%);height:auto;margin:0 auto 6px}
+.arc text{font:700 19px "Noto Serif SC",Georgia,serif;fill:light-dark(#5a3a2a,#e8d4c4)}
+.arc .o{fill:#ee7a12}
+.story h3{font:900 clamp(30px,4vw,46px)/1.12 "Noto Sans SC",sans-serif;color:#ee7a12;text-align:center}
+html[data-lang=en] .story h3{font:400 clamp(34px,4.4vw,50px)/1.05 Anton,Impact,sans-serif}
+.story .lead{text-align:center;max-width:34em;margin:14px auto 0;font-size:17px}
+.st{max-width:1240px;margin:0 auto}
+.st+.st{margin-top:clamp(48px,7vw,96px)}
+.origin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:32px}
+.origin ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.origin li{display:flex;gap:14px;align-items:baseline;padding:14px 18px;border-radius:14px;background:light-dark(#ffffffcc,#ffffff10)}
+.origin li b{color:#ee7a12;white-space:nowrap;min-width:6.5em}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:#ee7a12;color:#fff;border-radius:16px;padding:18px 16px;text-align:center}
+.stat big{display:block;font:400 clamp(34px,4vw,50px)/1 Anton,Impact,sans-serif}
+.stat span{font-size:14px;font-weight:600}
+.origin figure{margin:0;border-radius:20px;overflow:hidden}
+.origin figure img{width:100%}
+.cmp{margin-top:32px;background:light-dark(#fff3d9,#2a1a0e);border-radius:20px;padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:center}
+.cmp figure{margin:0;border-radius:16px;overflow:hidden;position:relative}
+.cmp figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.badge17{position:absolute;left:14px;top:14px;width:104px;height:104px;border-radius:50%;background:#ee7a12;color:#fff;display:grid;place-content:center;text-align:center;font-weight:700;font-size:14px;line-height:1.2}
+.badge17 b{font:400 34px/1 Anton,Impact,sans-serif}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:10px 8px;border-bottom:1px solid light-dark(#efd9b0,#4a3220);text-align:left;vertical-align:middle}
+.cmp thead th{font-size:16px}
+.cmp thead th:last-child,.cmp td:last-child{color:light-dark(#b85500,#ffb066);font-weight:700}
+.cmp tbody th{color:var(--soft);font-weight:600;white-space:nowrap;width:5.5em}
+.bar{height:10px;border-radius:99px;background:light-dark(#f6e2bd,#4a3220);position:relative;min-width:60px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:#ee7a12}
+.craft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.card{background:light-dark(#fff,#241413);border-radius:18px;overflow:hidden;border:3px solid #ee7a12}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card div{padding:16px 18px 20px}
+.card h4{margin:0 0 6px;font-size:20px;color:#ee7a12}
+.card p{margin:0;font-size:15px}
+.peel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:24px}
+.peel figure{margin:0;border-radius:20px;overflow:hidden;background:#fff}
+.peel ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.peel li{padding:14px 18px;border-left:4px solid #ee7a12;background:light-dark(#ffffffcc,#ffffff10);border-radius:0 12px 12px 0}
+.peel li b{display:block;color:#ee7a12}
+@media(max-width:760px){.origin,.cmp,.peel{grid-template-columns:minmax(0,1fr)}.craft{grid-template-columns:minmax(0,1fr)}.cmp figure img{aspect-ratio:16/10}.cmp table{font-size:13px}.cmp th,.cmp td{padding:8px 4px}}
+</style>
+<div class="band story" id="mandarin-story">
+  <section class="st">
+    <svg class="arc" viewBox="0 0 560 70" aria-hidden="true"><path id="arcp" d="M20 62 Q280 2 540 62" fill="none"/><path d="M20 66 Q280 6 540 66" fill="none" stroke="#5a3a2a" stroke-width="1.2"/><text><textPath href="#arcp" startOffset="50%" text-anchor="middle">来自中国 <tspan class="o">YONGQUAN MANDARIN</tspan> 无核蜜桔之乡</textPath></text></svg>
+    <h3><span class="zh">好桔靠基因，也靠天生</span><span class="en">Good genes, good ground</span></h3>
+    <p class="lead"><span class="zh">涌泉蜜桔是全国农产品地理标志产品。涌泉镇的气候，加上 30 年的老桔树，才有这一口甜。</span><span class="en">Yongquan mandarins carry China's national geographical indication for farm produce. Yongquan's climate and 30-year-old trees are where the sweetness comes from.</span></p>
+    <div class="origin">
+      <div>
+        <ul>
+          <li><b><span class="zh">产地</span><span class="en">Origin</span></b><span><span class="zh">浙江省临海市涌泉镇，亚热带季风气候，四季分明</span><span class="en">Yongquan town, Linhai, Zhejiang. Subtropical monsoon climate, four clear seasons</span></span></li>
+          <li><b><span class="zh">春夏</span><span class="en">Spring–summer</span></b><span><span class="zh">雨热同步，雨水和热量一起来</span><span class="en">Rain and warmth arrive together</span></span></li>
+          <li><b><span class="zh">秋季</span><span class="en">Autumn</span></b><span><span class="zh">光温互补，日照足、温差好，糖分慢慢攒起来</span><span class="en">Sun and temperature balance out, so sugar builds slowly</span></span></li>
+        </ul>
+        <div class="stats" style="margin-top:12px">
+          <div class="stat"><big>30<small style="font-size:.5em">+</small></big><span><span class="zh">年老桔树</span><span class="en">year-old trees</span></span></div>
+          <div class="stat"><big>1800<small style="font-size:.5em">+</small></big><span><span class="zh">小时年日照</span><span class="en">hours of sun a year</span></span></div>
+          <div class="stat"><big>17°</big><span><span class="zh">甜度可达</span><span class="en">Brix, up to</span></span></div>
+        </div>
+      </div>
+      <figure><img src="ontree.webp" alt="A ripe Yongquan mandarin hanging among leaves in the orchard" width="1000" height="860" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="st">
+    <h3><span class="zh">树上自然熟，桔子届的甜度天花板</span><span class="en">Ripened on the tree</span></h3>
+    <div class="cmp">
+      <figure><img src="squeeze.webp" alt="A hand squeezing a halved mandarin, juice dripping" width="1200" height="768" loading="lazy"><span class="badge17"><span><span class="zh">甜度可达</span><span class="en">Up to</span></span><b>17°</b></span></figure>
+      <div class="scroll">
+        <table>
+          <thead><tr><th></th><th><span class="zh">普通蜜桔</span><span class="en">Typical mandarin</span></th><th><span class="zh">涌泉蜜桔</span><span class="en">Yongquan mandarin</span></th></tr></thead>
+          <tbody id="cmp-rows"></tbody>
+        </table>
+        <p style="margin:10px 0 0;font-size:13px;color:var(--soft)"><span class="zh">条形为口感对比示意，非实测数据。</span><span class="en">Bars show relative taste, not lab measurements.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="st">
+    <h3><span class="zh">一年一次的限量美味</span><span class="en">Once a year, done properly</span></h3>
+    <p class="lead"><span class="zh">大脑壳涌泉蜜桔采用高端有机农场作业标准，用心栽培每一粒蜜桔。</span><span class="en">We grow to high-end organic farm standards and look after every single mandarin.</span></p>
+    <div class="craft">
+      <article class="card"><img src="oldtree.webp" alt="" width="1200" height="648" loading="lazy" style="object-position:50% 40%"><div><h4><span class="zh">30 年老桔树</span><span class="en">30-year-old trees</span></h4><p><span class="zh">经 30 年老桔树呵护，把岁月化为蜜桔醇香，口感更甜，糖度更高。</span><span class="en">Decades-old trees turn time into richer flavour: sweeter taste, higher sugar.</span></p></div></article>
+      <article class="card"><img src="organic.webp" alt="A hand holding dark organic fertiliser over soil" width="1200" height="667" loading="lazy"><div><h4><span class="zh">有机肥料种植</span><span class="en">Organic fertiliser</span></h4><p><span class="zh">100% 采用有机肥料，农药残留检测更严苛，只栽培天然、纯净的涌泉蜜桔。</span><span class="en">100% organic fertiliser and stricter pesticide-residue testing, for clean, natural fruit.</span></p></div></article>
+      <article class="card"><img src="picking.webp" alt="Hands cutting a mandarin from the branch with orange clippers" width="1194" height="675" loading="lazy"><div><h4><span class="zh">人工采摘</span><span class="en">Picked by hand</span></h4><p><span class="zh">糖度、果径、果重、果色、瑕疵全方位达标，才能成为大脑壳涌泉蜜桔。</span><span class="en">Only fruit that passes on sugar, size, weight, colour and blemishes becomes a Big Knocker mandarin.</span></p></div></article>
+    </div>
+  </section>
+
+  <section class="st">
+    <h3><span class="zh">饱满化渣，吃桔带皮</span><span class="en">So thin-skinned you can eat the peel</span></h3>
+    <div class="peel">
+      <figure><img src="juice.webp" alt="A whole and a halved mandarin beside a glass of fresh mandarin juice" width="1200" height="777" loading="lazy"></figure>
+      <ul>
+        <li><b><span class="zh">皮仅 1 mm</span><span class="en">Peel just 1 mm</span></b><span class="zh">高山种植无污染，桔皮光滑、桔油少，连皮吃也不酸涩。</span><span class="en">Grown high on clean hillsides. Smooth peel, little oil, not bitter even when eaten whole.</span></li>
+        <li><b><span class="zh">一颗桔一杯汁</span><span class="en">One mandarin, one glass</span></b><span class="zh">徒手就能榨出汁，鲜甜多汁。</span><span class="en">Juicy enough to squeeze by hand.</span></li>
+        <li><b><span class="zh">独特香气</span><span class="en">Its own fragrance</span></b><span class="zh">带皮吃，有一股清新的桔香。</span><span class="en">Eaten with the peel, it has a fresh citrus scent.</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
   <article class="band prod" id="red-box" style="--c:#b5121b;--t:#fff3e2;--a:#e2b469">
     <div class="wrap">
       <figure class="pic"><img src="red-box.webp" alt="Red Big Luck gift box lid beside a carton of Yongquan mandarins" width="1500" height="1000" loading="lazy"></figure>
@@ -164,14 +268,14 @@ html[data-lang=en] .prod h3{font:400 clamp(36px,4.8vw,58px)/1.02 Anton,Impact,sa
 
   <article class="band prod" id="premium-box" style="--c:#f29321;--t:#2a1305;--a:#fff8ee">
     <div class="wrap">
-      <figure class="pic cut"><img src="premium-box.webp" alt="Orange and white Yongquan mandarin box with a basket of mandarins, a Big Knocker gift bag and a Canada special sign" width="1400" height="1182" loading="lazy"></figure>
+      <figure class="pic"><img src="classic.webp" alt="Smiling woman holding an orange and white Yongquan mandarin box in a sunny orchard" width="1200" height="914" loading="lazy"></figure>
       <div>
-        <span class="tag"><span class="zh">加拿大特供</span><span class="en">Canada special</span></span>
-        <h3><span class="zh">涌泉蜜桔 经典箱</span><span class="en">Classic Yongquan box</span></h3>
+        <span class="tag"><span class="zh">自吃分享</span><span class="en">For sharing</span></span>
+        <h3><span class="zh">畅吃分享标准装</span><span class="en">Share-size standard box</span></h3>
         <div class="line" style="color:#fff8ee"><span class="zh">品味生活，甜蜜至上。</span><span class="en">Taste life, sweet first.</span></div>
-        <p class="d"><span class="zh">橙白配色、画着桔树枝的经典款，写着“没有核的橘子”。家里常备一箱，想吃随时剥。</span><span class="en">Our classic orange and white box with a painted mandarin branch, printed "the mandarin without seeds". Keep a box at home and peel one whenever you like.</span></p>
+        <p class="d"><span class="zh">来自核心产区、30 年老桔树，挑的是特级大果。橙白配色的经典箱，家里常备一箱，想吃随时剥。</span><span class="en">From the core growing area and 30-year-old trees, in the top grade. The classic orange and white box to keep at home and peel whenever you like.</span></p>
         <details><summary><span class="zh">产品信息</span><span class="en">Product details</span></summary>
-          <dl><dt><span class="zh">净重</span><span class="en">Net weight</span></dt><dd>4 LB</dd><dt><span class="zh">包装</span><span class="en">Packaging</span></dt><dd><span class="zh">橙白彩印瓦楞箱，可配手提袋</span><span class="en">Printed corrugated box, gift bag available</span></dd><dt><span class="zh">品种</span><span class="en">Variety</span></dt><dd><span class="zh">涌泉蜜桔，无核</span><span class="en">Yongquan mandarin, seedless</span></dd></dl>
+          <dl><dt><span class="zh">净重</span><span class="en">Net weight</span></dt><dd>4 LB</dd><dt><span class="zh">包装</span><span class="en">Packaging</span></dt><dd><span class="zh">加厚加固纸盒</span><span class="en">Thick reinforced carton</span></dd><dt><span class="zh">果径</span><span class="en">Size</span></dt><dd><span class="zh">特级 ≥ 6 cm</span><span class="en">Top grade, 6 cm and up</span></dd><dt><span class="zh">产地</span><span class="en">Origin</span></dt><dd><span class="zh">浙江省临海市涌泉镇</span><span class="en">Yongquan, Linhai, Zhejiang</span></dd><dt><span class="zh">品种</span><span class="en">Variety</span></dt><dd><span class="zh">涌泉蜜桔，无核</span><span class="en">Yongquan mandarin, seedless</span></dd></dl>
         </details>
       </div>
     </div>
@@ -179,18 +283,35 @@ html[data-lang=en] .prod h3{font:400 clamp(36px,4.8vw,58px)/1.02 Anton,Impact,sa
 
   <article class="band prod flip" id="gift-25" style="--c:#fffdf8;--t:#2a1305;--a:#f29321">
     <div class="wrap">
-      <figure class="pic cut zoom"><img src="gift25.webp" alt="White gift box with an orange flower lid, holding 25 mandarins in foam cups" width="1400" height="1355" loading="lazy"></figure>
+      <figure class="pic cut"><img src="gift25.webp" alt="White gift box with an orange flower lid, holding 25 mandarins in foam cups" width="1400" height="1355" loading="lazy"></figure>
       <div>
-        <span class="tag" style="color:#fff"><span class="zh">精装礼盒</span><span class="en">Premium gift box</span></span>
-        <h3><span class="zh">25 颗精装礼盒</span><span class="en">25-piece gift box</span></h3>
-        <div class="line"><span class="zh">一颗一格，颗颗挑过。</span><span class="en">One cup per mandarin, each one hand-picked.</span></div>
-        <p class="d"><span class="zh">白底橙花盒面，打开是 25 颗蜜桔整整齐齐躺在独立海绵格里，配手提袋，拿得出手的大礼。</span><span class="en">A white box with an orange flower on the lid. Open it to 25 mandarins set in their own foam cups. Comes with a gift bag for the big occasions.</span></p>
+        <span class="tag" style="color:#fff"><span class="zh">送礼首选</span><span class="en">For gifting</span></span>
+        <h3><span class="zh">逐粒精选礼盒装</span><span class="en">Hand-selected gift box</span></h3>
+        <div class="line"><span class="zh">越小越贵，一颗一格。</span><span class="en">Smaller is sweeter. One cup each.</span></div>
+        <p class="d"><span class="zh">像挑红酒一样逐粒精选。树龄越老、果型越小越醇甜，所以只选果径不超过 6 cm 的特级小果，25 粒各占一格，配手提袋。</span><span class="en">Selected one by one, the way fine wine grapes are. Older trees give smaller, sweeter fruit, so we keep only top-grade mandarins under 6 cm: 25 of them, each in its own cup, with a gift bag.</span></p>
         <details><summary><span class="zh">产品信息</span><span class="en">Product details</span></summary>
-          <dl><dt><span class="zh">数量</span><span class="en">Count</span></dt><dd><span class="zh">25 颗</span><span class="en">25 mandarins</span></dd><dt><span class="zh">包装</span><span class="en">Packaging</span></dt><dd><span class="zh">天地盖礼盒，海绵独立格，配手提袋</span><span class="en">Lidded gift box, foam cups, gift bag</span></dd><dt><span class="zh">品种</span><span class="en">Variety</span></dt><dd><span class="zh">涌泉蜜桔，无核</span><span class="en">Yongquan mandarin, seedless</span></dd></dl>
+          <dl><dt><span class="zh">规格</span><span class="en">Count</span></dt><dd><span class="zh">25 粒 / 箱</span><span class="en">25 per box</span></dd><dt><span class="zh">果径</span><span class="en">Size</span></dt><dd><span class="zh">特级 ≤ 6 cm</span><span class="en">Top grade, 6 cm or less</span></dd><dt><span class="zh">包装</span><span class="en">Packaging</span></dt><dd><span class="zh">定制减震托，配手提袋</span><span class="en">Custom shock-absorbing tray, gift bag</span></dd><dt><span class="zh">产地</span><span class="en">Origin</span></dt><dd><span class="zh">浙江省临海市涌泉镇</span><span class="en">Yongquan, Linhai, Zhejiang</span></dd><dt><span class="zh">品种</span><span class="en">Variety</span></dt><dd><span class="zh">涌泉蜜桔，无核</span><span class="en">Yongquan mandarin, seedless</span></dd></dl>
         </details>
       </div>
     </div>
   </article>
+  <style>
+  .faq{background:light-dark(#fff3d9,#2a1a0e)}
+  .faq h3{font:900 clamp(28px,3.6vw,40px)/1.1 "Noto Sans SC",sans-serif;margin-bottom:20px}
+  html[data-lang=en] .faq h3{font:400 clamp(32px,4vw,44px)/1.05 Anton,Impact,sans-serif}
+  .faq .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .faq article{background:light-dark(#fff,#241413);border-radius:16px;padding:20px 22px}
+  .faq h4{margin:0 0 8px;font-size:18px;color:#ee7a12}
+  .faq p{margin:0}
+  @media(max-width:760px){.faq .qs{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="band faq" id="mandarin-faq"><div class="wrap">
+    <h3><span class="zh">常见问题</span><span class="en">Questions</span></h3>
+    <div class="qs">
+      <article><h4><span class="zh">涌泉蜜桔怎么存放？</span><span class="en">How do I store them?</span></h4><p><span class="zh">放在阴凉通风处即可。想放久一点可以放冰箱 0–5°C 冷藏。常温请在 3–5 天内吃完，冷藏请在 7–10 天内吃完，口感最好。</span><span class="en">Somewhere cool and airy is fine. To keep them longer, refrigerate at 0–5°C. At room temperature eat within 3–5 days; refrigerated, within 7–10 days.</span></p></article>
+      <article><h4><span class="zh">不同等级口味有区别吗？</span><span class="en">Do the grades taste different?</span></h4><p><span class="zh">涌泉蜜桔比较特别：树龄越大，果实越小，果肉越鲜甜无渣。我们全部选用 30 年老桔树，可以按自吃或送礼来选。</span><span class="en">Yongquan mandarins are unusual: the older the tree, the smaller and sweeter the fruit. All of ours come from 30-year-old trees, so choose by whether they're for home or a gift.</span></p></article>
+    </div>
+  </div></div>
 </section>
 
 <section id="bayberry">
@@ -330,10 +451,21 @@ html[data-lang=en] .contact h2{font:400 clamp(36px,4.8vw,56px)/1.04 Anton,Impact
   setLang(start);
   document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
 
+  const R=[
+    ['品种|Variety','普通蜜桔|Typical mandarin','涌泉蜜桔|Yongquan mandarin'],
+    ['产地|Origin','全国各地|All over China','浙江临海涌泉镇|Yongquan, Linhai'],
+    ['树龄|Tree age','5 年以上|5+ years','30 年以上老树|30+ years'],
+    ['口感|Taste','酸甜为主，口感复杂|Sweet-sour, mixed','鲜甜化渣，果肉细腻|Sweet, tender, no pulp left'],
+    ['酸度|Acidity',65,15],['甜度|Sweetness',50,85],['化渣度|Tenderness',50,95],['果皮厚度|Peel thickness',50,15],
+    ['上市时间|In season','9 月上旬|Early Sep','11 月中下旬|Mid–late Nov']
+  ];
+  const L=t=>{const [a,b]=String(t).split('|');return `<span class="zh">${a}</span><span class="en">${b}</span>`};
+  const cell=v=>typeof v==='number'?`<div class="bar" role="img" aria-label="${v}%"><i style="width:${v}%"></i></div>`:L(v);
+  document.getElementById('cmp-rows').innerHTML=R.slice(1).map(r=>`<tr><th scope="row">${L(r[0])}</th><td>${cell(r[1])}</td><td>${cell(r[2])}</td></tr>`).join('');
   const zh=['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'];
   const en=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   document.getElementById('months').innerHTML=zh.map((z,i)=>{
-    const jun=i===5,dec=i===11;
+    const jun=i===5,dec=i>=10;
     const tag=jun?'<span class="tag"><span class="zh">杨梅</span><span class="en">Bayberry</span></span>':dec?'<span class="tag"><span class="zh">涌泉蜜桔</span><span class="en">Mandarin</span></span>':'<span class="tag">&nbsp;</span>';
     const inner=`<span class="num">${i+1}</span><span><span class="zh">${z}</span><span class="en">${en[i]}</span></span>${tag}`;
     return jun?`<a class="m on jun" href="#bayberry">${inner}</a>`:dec?`<a class="m on dec" href="#mandarins">${inner}</a>`:`<div class="m">${inner}</div>`;
